@@ -1,6 +1,6 @@
 # Yomu Web
 
-**[ブラウザで Yomu を開く](https://masayakiudon.github.io/yomu-web/)** · Web 版 `1.0.2`
+**[ブラウザで Yomu を開く](https://masayakiudon.github.io/yomu-web/)** · Web 版 `1.2.0`
 
 Markdown・TXT・JSON・CSV・TSV を読むための Web アプリです。**ファイルを開く**で端末の文書を選び、**Preview** で読むか **Source** で編集します。対応ブラウザでは、ホーム画面への追加と、初回読み込み後のオフライン利用ができます。
 
